@@ -1,0 +1,414 @@
+{
+  "appgroup_id": "693160929f4f6a9db0ad5266",
+  "appgroup_name": "Startup Scouting",
+  "apps": {
+    "startup_verwaltung": {
+      "app_id": "6931606d415f5d471b393888",
+      "name": "Startup-Verwaltung",
+      "controls": {
+        "company_name": {
+          "identifier": "company_name",
+          "label": "Firmenname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "founding_year": {
+          "identifier": "founding_year",
+          "label": "Gr\u00fcndungsjahr",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "country": {
+          "identifier": "country",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "city": {
+          "identifier": "city",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "website": {
+          "identifier": "website",
+          "label": "Website",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url",
+          "description": "An URL value according to RFC 3986 (or `null`)."
+        },
+        "contact_email": {
+          "identifier": "contact_email",
+          "label": "Kontakt E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "contact_phone": {
+          "identifier": "contact_phone",
+          "label": "Kontakt Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "company_stage": {
+          "identifier": "company_stage",
+          "label": "Unternehmensstadium",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "employee_count": {
+          "identifier": "employee_count",
+          "label": "Mitarbeiteranzahl",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "funding_status": {
+          "identifier": "funding_status",
+          "label": "Finanzierungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "company_description": {
+          "identifier": "company_description",
+          "label": "Kurzbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "scouting_aktivitaeten": {
+      "app_id": "6931606ee0b0ef4c591f915c",
+      "name": "Scouting-Aktivit\u00e4ten",
+      "controls": {
+        "activity_date": {
+          "identifier": "activity_date",
+          "label": "Aktivit\u00e4tsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "scout_firstname": {
+          "identifier": "scout_firstname",
+          "label": "Scout Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "scout_lastname": {
+          "identifier": "scout_lastname",
+          "label": "Scout Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "startup_scouted": {
+          "identifier": "startup_scouted",
+          "label": "Gescoutetes Startup",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`."
+        },
+        "interaction_type": {
+          "identifier": "interaction_type",
+          "label": "Interaktionsart",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "evaluation_notes": {
+          "identifier": "evaluation_notes",
+          "label": "Bewertungsnotizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "innovation_score": {
+          "identifier": "innovation_score",
+          "label": "Innovationsbewertung",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "market_fit_assessment": {
+          "identifier": "market_fit_assessment",
+          "label": "Market-Fit Einsch\u00e4tzung",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "follow_up_actions": {
+          "identifier": "follow_up_actions",
+          "label": "Follow-up Ma\u00dfnahmen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "priority_level": {
+          "identifier": "priority_level",
+          "label": "Priorit\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        }
+      }
+    },
+    "loesungen": {
+      "app_id": "6931606e800b36a42d8738ef",
+      "name": "L\u00f6sungen",
+      "controls": {
+        "startup_reference": {
+          "identifier": "startup_reference",
+          "label": "Startup",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`."
+        },
+        "solution_name": {
+          "identifier": "solution_name",
+          "label": "L\u00f6sungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "solution_description": {
+          "identifier": "solution_description",
+          "label": "L\u00f6sungsbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "target_market": {
+          "identifier": "target_market",
+          "label": "Zielmarkt",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "value_proposition": {
+          "identifier": "value_proposition",
+          "label": "Alleinstellungsmerkmal",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "technology_used": {
+          "identifier": "technology_used",
+          "label": "Verwendete Technologie",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "maturity_level": {
+          "identifier": "maturity_level",
+          "label": "Reifegrad",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "market_segments": {
+          "identifier": "market_segments",
+          "label": "Marktsegmente",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`."
+        }
+      }
+    },
+    "startup_erfassung": {
+      "app_id": "6931606fdcc2e78a686df832",
+      "name": "Startup-Erfassung",
+      "controls": {
+        "new_company_name": {
+          "identifier": "new_company_name",
+          "label": "Firmenname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "new_website": {
+          "identifier": "new_website",
+          "label": "Website",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url",
+          "description": "An URL value according to RFC 3986 (or `null`)."
+        },
+        "new_country": {
+          "identifier": "new_country",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "new_city": {
+          "identifier": "new_city",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "new_company_stage": {
+          "identifier": "new_company_stage",
+          "label": "Unternehmensstadium",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`."
+        },
+        "new_company_description": {
+          "identifier": "new_company_description",
+          "label": "Kurzbeschreibung Startup",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "new_solution_name": {
+          "identifier": "new_solution_name",
+          "label": "L\u00f6sungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "new_solution_description": {
+          "identifier": "new_solution_description",
+          "label": "L\u00f6sungsbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "new_value_proposition": {
+          "identifier": "new_value_proposition",
+          "label": "Alleinstellungsmerkmal",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "new_market_segments": {
+          "identifier": "new_market_segments",
+          "label": "Marktsegmente",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`."
+        },
+        "discovery_date": {
+          "identifier": "discovery_date",
+          "label": "Entdeckungsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "discovered_by_firstname": {
+          "identifier": "discovered_by_firstname",
+          "label": "Entdecker Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "discovered_by_lastname": {
+          "identifier": "discovered_by_lastname",
+          "label": "Entdecker Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    },
+    "marktsegmente": {
+      "app_id": "69316066e0b18bdfa5255892",
+      "name": "Marktsegmente",
+      "controls": {
+        "segment_name": {
+          "identifier": "segment_name",
+          "label": "Segmentname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "industry_category": {
+          "identifier": "industry_category",
+          "label": "Branchenkategorie",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "segment_description": {
+          "identifier": "segment_description",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "technology_focus": {
+          "identifier": "technology_focus",
+          "label": "Technologiefokus",
+          "type": "multiplelookup",
+          "subtype": "checkbox",
+          "fulltype": "multiplelookup/checkbox",
+          "description": "Arbitrary number of selected options out of multiple available ones.\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be a list of keys from this `lookup_data` attribute."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Startup-Verwaltung",
+      "Scouting-Aktivit\u00e4ten",
+      "L\u00f6sungen",
+      "Startup-Erfassung",
+      "Marktsegmente"
+    ]
+  }
+}
